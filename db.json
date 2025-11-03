@@ -1,0 +1,89 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "imageUrl": "/images/apple.png",
+      "name": "Apple",
+      "count": 10,
+      "size": {
+        "width": 100,
+        "height": 100
+      },
+      "weight": "200g",
+      "comments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "2",
+      "imageUrl": "images/pear.png",
+      "name": "Pear",
+      "count": 5,
+      "size": {
+        "width": 120,
+        "height": 120
+      },
+      "weight": "150g",
+      "comments": [
+        3
+      ]
+    },
+    {
+      "id": "3",
+      "imageUrl": "images/orange.png",
+      "name": "Orange",
+      "count": 8,
+      "size": {
+        "width": 110,
+        "height": 110
+      },
+      "weight": "180g",
+      "comments": []
+    },
+    {
+      "name": "candy",
+      "count": 5,
+      "imageUrl": "https://www.dylanscandybar.com/cdn/shop/files/20250314-By-Asha-Fuller-DCB-0054.jpg?v=1743444942&width=1946",
+      "size": {
+        "width": 100,
+        "height": 100
+      },
+      "weight": "5",
+      "comments": [],
+      "id": "077a"
+    },
+    {
+      "id": "cbc7",
+      "name": "gummybear",
+      "count": 10,
+      "imageUrl": "https://palmercandy.com/cdn/shop/collections/gummi_bear_2048x.jpg?v=1708549349",
+      "size": {
+        "width": 100,
+        "height": 100
+      },
+      "weight": "15",
+      "comments": []
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "productId": 1,
+      "description": "Very fresh",
+      "date": "14:00 15.08.2025"
+    },
+    {
+      "id": "2",
+      "productId": 1,
+      "description": "Sweet",
+      "date": "14:00 15.10.2025"
+    },
+    {
+      "id": "3",
+      "productId": 3,
+      "description": "seems ripe enough",
+      "date": "14:00 15.07.2025"
+    }
+  ]
+}

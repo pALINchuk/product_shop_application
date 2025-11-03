@@ -1,0 +1,1 @@
+# React + TypeScript + Vite + Redux Product Shop Application
